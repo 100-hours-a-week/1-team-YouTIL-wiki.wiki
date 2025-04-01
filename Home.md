@@ -5,7 +5,7 @@ https://www.figma.com/board/AU2QiLEEloESwqTLpZrNwd/1조-피그잼?node-id=0-1&p=
 
 
 ## 피그마
-https://www.figma.com/design/jIk89qWvhwYS70PNbwXFkx/1조-피그마?node-id=7937-54123&p=f&t=vJVas5HEnBgM6h8i-0
+https://www.figma.com/design/USwGLGZD31cU3UQbFnq7C8/1조-피그마?node-id=2273-540548&p=f&t=xeV4T8f1Iax6uhwd-0
 
 ## 데이터셋
 
