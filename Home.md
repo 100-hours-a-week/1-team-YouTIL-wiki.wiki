@@ -76,7 +76,3 @@
 - [Google Sheet](https://docs.google.com/spreadsheets/d/14xPnrW6YOOexlFOxxHSQ19Jm4NropFasXRhBX-RRaTM/edit?gid=0#gid=0)
 
 <br>
-
-## 하위 위키 보기
-- [Frontend Wiki 바로가기](#)
-- [Backend Wiki 바로가기](#)
