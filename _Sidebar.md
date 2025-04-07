@@ -10,7 +10,7 @@
 ---
 
 ## 📅 계획 / Plan
-- [1. Sprint Backlog](./Sprint-Backlog)
+- [1. Sprint Backlog](https://github.com/100-hours-a-week/1-team-FC-wiki/wiki/Sprint%E2%80%90Backlog)
 - [2. Sprint Planning](./Sprint-Planning)
 - [3. Product Backlog](./Product-Backlog)
 - [4. Release Planning](./Release-Planning)
