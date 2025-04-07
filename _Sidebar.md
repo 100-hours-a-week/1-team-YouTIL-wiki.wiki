@@ -4,7 +4,7 @@
 ---
 
 ## 🛠️ 개발 위키
-- [1. Backend Wiki](./-Backend-Wiki)
+- [1. Backend Wiki](./Backend-Wiki)
 - [2. Frontend Wiki](./2.-Frontend-Wiki)
 
 ---
