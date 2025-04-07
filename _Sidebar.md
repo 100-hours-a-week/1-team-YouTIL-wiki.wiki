@@ -13,7 +13,7 @@
 - [1. Sprint Backlog](https://github.com/100-hours-a-week/1-team-FC-wiki/wiki/Sprint%E2%80%90Backlog)
 - [2. Sprint Planning](./Sprint-Planning)
 - [3. Product Backlog](./Product-Backlog)
-- [4. Release Planning] (https://github.com/100-hours-a-week/1-team-FC-wiki/wiki/Release%E2%80%90Planning)
+- [4. Release Planning] (Release Planning)
 
 ---
 
