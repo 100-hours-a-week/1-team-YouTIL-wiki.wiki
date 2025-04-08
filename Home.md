@@ -37,10 +37,10 @@
 
 | 분류 | 기술 |
 |------|------|
-| Frontend | Ex) React, TypeScript |
-| Backend | Ex) Spring Boot |
-| DevOps | Ex) GitHub Actions, Docker, Nginx, AWS |
-| AI | Ex) Pytorch |
+| Frontend | React, TypeScript |
+| Backend | Spring Boot, MySQL,MongoDB |
+| DevOps | Github Actions, Docker, AWS, GCP, Terraform, ArgoCD |
+| AI | Python, Pytorch |
 
 <br>
 
