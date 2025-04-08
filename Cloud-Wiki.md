@@ -36,8 +36,8 @@ MM/DD ~ | 모니터링, 오프스 타임그래픽 테스트
 
 <p>최종적으로 Cloud Wiki는 하위 조치, 파이프라인, 정책 관리까지 한 구조의 IaC 활성화를 통해, 자본과도화 가능한 파이프라인 및 개발 환경을 가지고 입니다.</p></body></html># 프로젝트 이름 Cloud Wiki ☁️
 
-### [[서비스 바로가기](여기에_서비스_URL_삽입)](여기에_서비스_URL_삽입)  
-[[Cloud Repository](여기에_클라우드_레포_URL_삽입)](여기에_클라우드_레포_URL_삽입)
+### [[서비스 바로가기](여기에_서비스_URL_삽입)] 
+[[Cloud Repository](여기에_클라우드_레포_URL_삽입)]
 
 <br />
 
@@ -93,9 +93,9 @@ terraform/
 <br />
 
 ## 트러블 슈팅
-- [[1. Terraform backend state lock issue](https://chatgpt.com/c/%EB%A7%81%ED%81%AC)](링크)
-- [[2. ALB routing 문제](https://chatgpt.com/c/%EB%A7%81%ED%81%AC)](링크)
-- [[3. CloudWatch Metrics 누락 이슈](https://chatgpt.com/c/%EB%A7%81%ED%81%AC)](링크)
+- [[1. Terraform backend state lock issue](./)](링크)
+- [[2. ALB routing 문제](./)](링크)
+- [[3. CloudWatch Metrics 누락 이슈](./)](링크)
 
 <br />
 
