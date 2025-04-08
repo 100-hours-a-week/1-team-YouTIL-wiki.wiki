@@ -1,4 +1,4 @@
-<html><head></head><body><h1>프로젝트 이름 Cloud Wiki ☁️</h1>
+<html><head></head><body><h1>YouTIL Cloud Wiki ☁️</h1>
 <h3><a href="">서비스 바로가기</a></h3>
 <p><a href="">Cloud Repository</a></p>
 <h2>목차</h2>
