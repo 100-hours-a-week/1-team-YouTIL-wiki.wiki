@@ -1,6 +1,6 @@
 <html><head></head><body><h1>YouTIL Cloud Wiki ☁️</h1>
 <h3><a href="">서비스 바로가기</a></h3>
-<p><a href="">Cloud Repository</a></p>
+<p><a href="https://github.com/100-hours-a-week/1-team-YouTIL-cloud">Cloud Repository</a></p>
 
 ## 목차
 > - [인프라 개발 일정](#인프라-개발-일정)
