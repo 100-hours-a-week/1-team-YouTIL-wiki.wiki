@@ -14,10 +14,10 @@
 
 기간 | 주요 작업
 -- | --
-MM/DD ~ | VPC 구성, EC2, ALB 구성
-MM/DD ~ | RDS 및 S3 연계, IAM 구성
-MM/DD ~ | Terraform CI/CD 구성
-MM/DD ~ | 모니터링, 오프스 타임그래픽 테스트
+25/04 ~ | Web-3Tier 구축
+25/05 ~ | 장애 테스트
+25/06 ~ | EKS, ArgoCD 도입
+25/07 ~ | 부하 테스트
 
 ## 인프라 콘베션 루르
 
