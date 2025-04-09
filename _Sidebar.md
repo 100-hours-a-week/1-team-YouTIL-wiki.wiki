@@ -1,5 +1,7 @@
 ## 🏠 Home
 - [1. Home](./Home)
+- [2. Vision](./Vision)
+- [3. RoadMap](./RoadMap)
 
 ---
 
@@ -20,6 +22,4 @@
 
 ## 🧾 회고 / Review
 - [1. Review](./Review)
-- [2. RoadMap](./RoadMap)
-- [3. Vision](./Vision)
-- [4.etc](./etc)
+- [2.etc](./etc)
