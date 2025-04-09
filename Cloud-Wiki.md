@@ -10,7 +10,7 @@
 > - [CI/CD 파이프라인](#CI/CD 파이프라인)
 > - [IaC 및 보안 관리 도구](#IaC 및 보안 관리 도구)
 
-<h2>인프라 개발 일정</h2>
+##인프라 개발 일정
 
 기간 | 주요 작업
 -- | --
@@ -19,7 +19,7 @@ MM/DD ~ | RDS 및 S3 연계, IAM 구성
 MM/DD ~ | Terraform CI/CD 구성
 MM/DD ~ | 모니터링, 오프스 타임그래픽 테스트
 
-## 인프라 콘베션 루르
+# 인프라 콘베션 루르
 
 ### 1. 테러폴 파일 구조 안
 ```
@@ -50,19 +50,19 @@ terraform/
 
 <br />
 
-## 트러블 슈팅
+# 트러블 슈팅
 - [[1. Terraform backend state lock issue](./)](링크)
 - [[2. ALB routing 문제](./)](링크)
 - [[3. CloudWatch Metrics 누락 이슈](./)](링크)
 
 <br />
 
-## 인프라 구성도
+# 인프라 구성도
 > 인프라 구성 이미지 (png/svg) 또는 Diagram 링크 삽입
 
 <br />
 
-## CI/CD 파이프라인
+# CI/CD 파이프라인
 - GitHub Actions 기반 Terraform CI 구축
 - PR 시 `terraform plan`, merge 시 `terraform apply`
 - 환경별 워크플로우 분리 (dev/prod)
@@ -70,7 +70,7 @@ terraform/
 
 <br />
 
-## IaC 및 보안 관리 도구
+# IaC 및 보안 관리 도구
 | 도구 | 역할 | 목적 |
 |--------|---------|---------|
 | Terraform | IaC 구현 | AWS 및 자유 조절과 자본과도 관리 |
