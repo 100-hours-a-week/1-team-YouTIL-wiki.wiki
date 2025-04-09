@@ -2,6 +2,7 @@
 
 ### 프로젝트 기간: 2025.03.31 ~  <br>
 ### [서비스 바로가기](your-link)
+![image](https://github.com/user-attachments/assets/151a6e4b-e886-4ef9-af17-ff075bc3fb22)
 
 <br>
 
