@@ -1,29 +1,6 @@
 <html><head></head><body><h1>YouTIL Cloud Wiki ☁️</h1>
 <h3><a href="">서비스 바로가기</a></h3>
 <p><a href="">Cloud Repository</a></p>
-<h2>목차</h2>
-<blockquote>
-<ul>
-<li>
-<p><a href="">인프라 개발 일정</a></p>
-</li>
-<li>
-<p><a href="">인프라 콘베션 루르</a></p>
-</li>
-<li>
-<p><a href="">트러블-슈팅</a></p>
-</li>
-<li>
-<p><a href="">인프라 구성도</a></p>
-</li>
-<li>
-<p><a href="">CI/CD 파이프라인</a></p>
-</li>
-<li>
-<p><a href="">IaC 및 보안 관리 도구</a></p>
-</li>
-</ul>
-</blockquote>
 
 ## 목차
 > - [인프라 개발 일정](##인프라 개발 일정)
