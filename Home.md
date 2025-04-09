@@ -38,7 +38,7 @@
 | 분류 | 기술 |
 |------|------|
 | Frontend | React, TypeScript |
-| Backend | Spring Boot, MySQL,MongoDB |
+| Backend | Spring Boot, MySQL |
 | DevOps | Github Actions, Docker, AWS, GCP, Terraform, ArgoCD |
 | AI | Python, Pytorch |
 
