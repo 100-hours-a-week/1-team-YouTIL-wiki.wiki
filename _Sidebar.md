@@ -9,6 +9,7 @@
 - [1. Frontend Wiki](./Frontend-Wiki)
 - [2. Backend Wiki](./Backend-Wiki)
 - [3. Cloud Wiki](./Cloud-Wiki)
+- [4. AI Wiki](./AI-Wiki)
 
 ---
 
