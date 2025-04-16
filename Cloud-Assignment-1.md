@@ -33,7 +33,6 @@
 웹 서버 | Nginx (정적 파일 서빙)
 빌드 위치 | /home/ubuntu/1-team-YouTIL-fe/
 정적 배포 경로 | /var/www/youtil-fe/
-
 <details>
 
 <details>
@@ -119,7 +118,9 @@ kill -9 &lt;PID&gt;
 <pre><code class="language-bash">curl &lt;http://localhost:8000/docs&gt;
 # 또는 http://&lt;서버 IP&gt;:8000/docs
 </code></pre>
-<h3>✅ 배포 체크리스트</h3>
+
+<details>
+<summary><strong>✅ 배포 체크리스트</strong></summary>
 <ul>
 <li>[ ]  Cloud Storage 모델 최신화</li>
 <li>[ ]  서버에 모델 최신화</li>
