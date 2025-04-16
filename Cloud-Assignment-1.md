@@ -22,6 +22,7 @@
 
 <details>
 <summary><strong>🪧 구성 개요</strong></summary>
+
 항목 | 설명
 -- | --
 코드 저장소 | https://github.com/100-hours-a-week/1-team-YouTIL-fe
@@ -32,6 +33,7 @@
 웹 서버 | Nginx (정적 파일 서빙)
 빌드 위치 | /home/ubuntu/1-team-YouTIL-fe/
 정적 배포 경로 | /var/www/youtil-fe/
+
 <details>
 
 <h3>⚙️ 환경 설정</h3>
