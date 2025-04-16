@@ -11,7 +11,7 @@ YOUTIL 프로젝트는 초기 단계에서 빠른 기능 구현과 실험 중심
 - **서비스 구성**: 프론트엔드(Next.js), 백엔드(Spring Boot), AI 서버(FastAPI with Hugging Face)
 - **개발 인원**: FE 1명, BE 2명, AI 2명, 클라우드 2명
 - **서비스 트래픽**: 초기 사용자 수가 적고, 사용 시간도 비교적 예측 가능함 → **다운타임 감수 가능**
-![youtil_cloud](https://github.com/user-attachments/assets/1c69329e-08ff-4172-a75a-a8b0d7537181)
+[youtil_cloud](https://github.com/user-attachments/assets/1c69329e-08ff-4172-a75a-a8b0d7537181)
 
 ---
 
