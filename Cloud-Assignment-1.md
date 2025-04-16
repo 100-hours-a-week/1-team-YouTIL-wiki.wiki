@@ -20,7 +20,7 @@
 <details>
 <summary><strong>👀 스택</strong></summary>
 <p>GCP Compute Engine + Nginx</p>
-</details> ```
+</details>
 
 <h3>🪧 구성 개요</h3>
 
