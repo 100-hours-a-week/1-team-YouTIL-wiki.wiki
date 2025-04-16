@@ -2,7 +2,8 @@
 
 ### 프로젝트 기간: 2025.03.31 ~  <br>
 ### [서비스 바로가기](your-link)
-![Image](https://github.com/user-attachments/assets/2c37e086-634f-448d-84a2-1cf0e6c1371e)
+![image](https://github.com/user-attachments/assets/918a5c13-30b8-4944-b32b-b12c862a9535)
+
 
 <br>
 
@@ -21,6 +22,7 @@
 <br>
 
 ## 팀원 소개
+![image](https://github.com/user-attachments/assets/6772efb4-32ef-4090-8fa2-9b2ca097835d)
 
 | 이름 | 역할 | 주요 업무 |
 |------------------|------|------------|
