@@ -2,18 +2,24 @@
 <h3><a href="">서비스 바로가기</a></h3>
 <p><a href="https://github.com/100-hours-a-week/1-team-YouTIL-AI">AI Repository</a></p>
 
-## 목차
-> - [개발 일정](#개발-일정)
-> - [설계 문서](#설계-문서)
+## 📌 목차
 > - [사용 기술](#사용-기술)
-> - [배포 환경](#배포-환경)
+> - [설계 문서](#설계-문서)
 > - [트러블 슈팅](#트러블-슈팅)
 
-## 개발 일정
-
+## 사용 기술
+구분 | 스택 | 비고
+---|---|-----
+base model | Qwen, Gemma, Phi | 각각 코드 해석, til 생성, 질문 생성
+vector DB | Qdrant | 추가 예정
+tool | PyTorch, LangChain, RAG, LoRA | 추가 예정
+serving | vLLM, Fast API |
+dev environment | GCP, Nvidia | Docker, Kubernetes 고려중
 
 ## 설계 문서
 > - [단계1. 모델 API 설계](#단계1-모델-api-설계)
 > - [단계2. 모델 추론 성능 최적화](#단계2-모델-추론-성능-최적화)
 > - [단계3. 서비스 아키텍처 모듈화](#단계3-서비스-아키텍처-모듈화)
 
+## 트러블 슈팅
+(추가 예정)
