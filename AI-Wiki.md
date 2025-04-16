@@ -8,11 +8,11 @@
 > - [트러블 슈팅](#트러블-슈팅)
 
 ## 사용 기술
-구분 | 스택 | 비고
+구분 | 도구 | 비고
 ---|---|-----
 base model | Qwen, Gemma, Phi | 각각 코드 해석, til 생성, 질문 생성
 vector DB | Qdrant | 추가 예정
-tool | PyTorch, LangChain, RAG, LoRA | 추가 예정
+stack | PyTorch, LangChain, RAG, LoRA | 추가 예정
 serving | vLLM, Fast API |
 dev environment | GCP, Nvidia | Docker, Kubernetes
 
@@ -21,5 +21,4 @@ dev environment | GCP, Nvidia | Docker, Kubernetes
 > - [단계2. 모델 추론 성능 최적화](#단계2-모델-추론-성능-최적화)
 > - [단계3. 서비스 아키텍처 모듈화](#단계3-서비스-아키텍처-모듈화)
 
-## 트러블 슈팅
-(추가 예정)
+## 트러블 슈팅 (업데이트 예정)
