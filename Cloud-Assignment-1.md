@@ -36,7 +36,8 @@
 
 <details>
 
-<h3>⚙️ 환경 설정</h3>
+<details>
+<summary><strong>⚙️ 환경 설정</strong></summary>
 <h3>1. 우분투 서버 기본 설정</h3>
 <pre><code class="language-bash"># 패키지 업데이트
 sudo apt update &amp;&amp; sudo apt upgrade -y
@@ -96,6 +97,8 @@ nohup java -jar *.jar &gt; ~/youtil-be.log 2&gt;&amp;1 &amp;
 <p>☑️ 실행 후 tail -f ~/youtil-be.log 로 로그 확인</p>
 <p>☑️ 포트 8000 접속 테스트: <code>curl &lt;http://localhost:8000/docs</code>&gt;</p>
 </blockquote>
+<details>
+
 <h3>🛠 배포 절차</h3>
 <h3>1. 서버 접속</h3>
 <pre><code class="language-bash">ssh ubuntu@&lt;서버 IP&gt;
