@@ -21,7 +21,7 @@
 </details>
 
 <details>
-<summary><strong><h3>🪧 구성 개요</h3></strong></summary>
+<summary><strong>🪧 구성 개요</strong></summary>
 항목 | 설명
 -- | --
 코드 저장소 | https://github.com/100-hours-a-week/1-team-YouTIL-fe
