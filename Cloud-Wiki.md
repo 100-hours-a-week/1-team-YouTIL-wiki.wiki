@@ -13,7 +13,7 @@
 ## 설계 문서
 ### 1단계: [Big Bang 방식 수작업 배포](./Cloud-Assignment-1)
 
-### 2단계: [CI(지속적 통합) 파이프라인 구축 설계](./Cloud-Assignment-2)
+### 2단계: [CI(지속적 통합) 파이프라인 구축](./Cloud-Assignment-2)
 
 ### 3단계: [CD(지속적 배포) 파이프라인 구축](./Cloud-Assignment-3)
 
