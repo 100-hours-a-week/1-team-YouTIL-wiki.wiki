@@ -13,10 +13,15 @@
 <p><strong>CI/CD는 아직 적용되지 않았으며</strong>, 추후 GitHub Actions 및 Docker 기반 파이프라인으로 개선할 예정입니다.</p>
 <p>&lt;/aside&gt;</p>
 <hr>
+
 <h1><strong>배포 절차 설명서</strong></h1>
 <h2>프론트 배포</h2>
-<h3>👀 스택</h3>
+
+<details>
+<summary><strong>👀 스택</strong></summary>
 <p>GCP Compute Engine + Nginx</p>
+<details>
+
 <h3>🪧 구성 개요</h3>
 
 항목 | 설명
