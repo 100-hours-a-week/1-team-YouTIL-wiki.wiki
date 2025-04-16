@@ -96,7 +96,9 @@ nohup java -jar *.jar &gt; ~/youtil-be.log 2&gt;&amp;1 &amp;
 <p>☑️ 실행 후 tail -f ~/youtil-be.log 로 로그 확인</p>
 <p>☑️ 포트 8000 접속 테스트: <code>curl &lt;http://localhost:8000/docs</code>&gt;</p>
 </blockquote>
+
 <details>
+
 
 <h3>🛠 배포 절차</h3>
 <h3>1. 서버 접속</h3>
