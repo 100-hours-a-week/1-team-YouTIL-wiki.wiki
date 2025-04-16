@@ -99,7 +99,6 @@ nohup java -jar *.jar &gt; ~/youtil-be.log 2&gt;&amp;1 &amp;
 
 <details>
 
-
 <h3>🛠 배포 절차</h3>
 <h3>1. 서버 접속</h3>
 <pre><code class="language-bash">ssh ubuntu@&lt;서버 IP&gt;
