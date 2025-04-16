@@ -8,7 +8,7 @@
 ## 🛠️ 개발 위키
 - [1. Frontend Wiki](./Frontend-Wiki)
 - [2. Backend Wiki](./Backend-Wiki)
-- [3. Cloud Wiki](./Cloud-Wiki)
+- [3. Cloud Wiki](https://github.com/100-hours-a-week/1-team-YouTIL-cloud/wiki/home)
 - [4. AI Wiki](./AI-Wiki)
 
 ---
