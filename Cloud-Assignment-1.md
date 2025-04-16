@@ -8,10 +8,8 @@
 <li>프론트는 GCP 인스턴스에서 Nginx 기반으로 수동 배포되며,</li>
 <li>AI는 Hugging Face 모델을 저장하고 GCP 인스턴스에서 직접 서빙하는 구조입니다.</li>
 </ul>
-<p>&lt;aside&gt;
-⚠️</p>
-<p><strong>CI/CD는 아직 적용되지 않았으며</strong>, 추후 GitHub Actions 및 Docker 기반 파이프라인으로 개선할 예정입니다.</p>
-<p>&lt;/aside&gt;</p>
+> ⚠️ **CI/CD는 아직 적용되지 않았습니다.**  
+> 추후 GitHub Actions 및 Docker 기반 파이프라인으로 개선할 예정입니다.
 <hr>
 
 <h1><strong>배포 절차 설명서</strong></h1>
