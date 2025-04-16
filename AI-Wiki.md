@@ -14,7 +14,7 @@ base model | Qwen, Gemma, Phi | 각각 코드 해석, til 생성, 질문 생성
 vector DB | Qdrant | 추가 예정
 tool | PyTorch, LangChain, RAG, LoRA | 추가 예정
 serving | vLLM, Fast API |
-dev environment | GCP, Nvidia | Docker, Kubernetes 고려중
+dev environment | GCP, Nvidia | Docker, Kubernetes
 
 ## 설계 문서
 > - [단계1. 모델 API 설계](#단계1-모델-api-설계)
