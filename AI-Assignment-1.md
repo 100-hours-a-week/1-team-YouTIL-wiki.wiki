@@ -25,7 +25,7 @@ patch | String
 
 <li>
 <p>JSON body</p>
-    {
+<pre><code class="language-json">{
       "email": "a01088415234@gmail.com",
       "date": "2025-04-14"
       "repo": "Translator_Practice",
@@ -51,6 +51,7 @@ patch | String
     						      ]
     		 }
     }
+</code></pre>
 </li>
 
 <li>
