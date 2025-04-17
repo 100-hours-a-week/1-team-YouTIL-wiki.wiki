@@ -18,7 +18,7 @@
 <br />
 
 ## 설계과제
-프론트엔드 기술 스택 근거 작성   
+프론트엔드 기술 스택 선정 근거 작성   
 https://www.notion.so/1d0327b0321881e5b38fe961c39f7d6e?pvs=4
 
 User FlowChart 작성 - draw.io로 열기   
