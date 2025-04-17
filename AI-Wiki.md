@@ -5,7 +5,7 @@
 ## 📌 목차
 > - [사용 기술](#사용-기술)
 > - [설계 문서](#설계-문서)
->   - [단계1. 모델 API 설계](./AI-Assignment-1)
+>   - [단계1. 모델 API 설계](https://github.com/100-hours-a-week/1-team-YouTIL-ai/wiki/AI-Assignment-1)
 >   - [단계2. 모델 추론 성능 최적화](./AI-Assignment-2)
 >   - [단계3. 서비스 아키텍처 모듈화](./AI-Assignment-3)
 > - [트러블 슈팅](#트러블-슈팅)
