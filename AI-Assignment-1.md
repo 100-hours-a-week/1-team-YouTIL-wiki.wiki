@@ -21,10 +21,10 @@ patch | String
 
 
 </li>
-</ul>
 <!-- notionvc: 7981837a-4f2a-4eda-8cdd-01c365ab9dca -->
 
-- JSON body
+<li>
+<p>JSON body</p>
     
     ```json
     {
@@ -54,8 +54,22 @@ patch | String
     		 }
     }
     ```
+</li>
 
-<h3>2. 당일 Til 기반 모의 면접 질문지 생성 API</h3>
+<li>
+<p>response 예시</p>
+<pre><code class="language-json">{
+  &quot;user&quot;: &quot;test1@gmail.com&quot;,
+  &quot;repo&quot;: &quot;repo1&quot;,
+  &quot;title&quot;: &quot;2025-04-14 TIL - Kakao 로그인 요청 방식 개선&quot;,
+  &quot;keywords&quot;: [&quot;빌더 패턴&quot;, &quot;로그인 요청&quot;, &quot;테스트 코드&quot;],
+  &quot;content&quot;: &quot;# 2025-04-14 TIL\\n\\n- KakaoLoginRequest 객체를 생성자 방식에서 빌더 패턴으로 변경하였습니다.\\n  ```java\\n  KakaoLoginRequest.builder()\\n      .kakaoId(\\&quot;kakao123\\&quot;)\\n      .deviceToken(\\&quot;deviceToken\\&quot;)\\n      .build();\\n  ```\\n- 빌더 패턴은 가독성을 높이고, 선택적 인자 사용이 가능하며, 유지보수에 유리합니다.\\n- 테스트 코드에서 초기화 방식이 명확해졌으며, 인자 순서 실수를 방지할 수 있습니다.&quot;
+}
+</code></pre>
+</li>
+</ul>
+
+<h3>📍당일 Til 기반 모의 면접 질문지 생성 API (2차 MVP 서비스 출시)</h3>
 <ul>
 <li>
 <p>엔드 포인트: <code>POST/user/interview_generate</code></p>
@@ -79,44 +93,16 @@ til | String | 사용자 학습 내용 (Today I Learned)
 }
 </code></pre>
 </li>
-</ul>
 <!-- notionvc: af6de84d-f81d-462f-87f6-a4c4fd74c652 -->
 
-<p>Til 생성(response 예시)</p>
+<li>
+<p>response 예시</p>
 <pre><code class="language-json">{
-  &quot;user&quot;: &quot;test1@gmail.com&quot;,
-  &quot;repo&quot;: &quot;repo1&quot;,
-  &quot;title&quot;: &quot;2025-04-14 TIL - Kakao 로그인 요청 방식 개선&quot;,
-  &quot;keywords&quot;: [&quot;빌더 패턴&quot;, &quot;로그인 요청&quot;, &quot;테스트 코드&quot;],
-  &quot;content&quot;: &quot;# 2025-04-14 TIL\\n\\n- KakaoLoginRequest 객체를 생성자 방식에서 빌더 패턴으로 변경하였습니다.\\n  ```java\\n  KakaoLoginRequest.builder()\\n      .kakaoId(\\&quot;kakao123\\&quot;)\\n      .deviceToken(\\&quot;deviceToken\\&quot;)\\n      .build();\\n  ```\\n- 빌더 패턴은 가독성을 높이고, 선택적 인자 사용이 가능하며, 유지보수에 유리합니다.\\n- 테스트 코드에서 초기화 방식이 명확해졌으며, 인자 순서 실수를 방지할 수 있습니다.&quot;
-}
-</code></pre>
-<h3>2. 면접 질문 생성</h3>
-<pre><code class="language-python">from pydantic import BaseModel
-from typing import List
-
-class ContentItem(BaseModel):
-    date: str
-    til: str
-    difficulty: str
-
-class TILRequest(BaseModel):
-    email: str
-    content: List[ContentItem]
-</code></pre>
-<p><strong>출력 스키마 (Output JSON)</strong></p>
-<pre><code class="language-json">{
-  &quot;difficulty&quot;: &quot;중&quot;,
+  &quot;summary&quot;: &quot;FastAPI 유효성 검사 질문&quot;,
   &quot;question&quot;: &quot;FastAPI에서 POST 요청을 처리할 때, Pydantic을 통한 유효성 검사의 흐름을 설명해주세요.&quot;,
   &quot;answer&quot;: &quot;FastAPI에서는 Pydantic을 사용하여 요청 바디를 검증할 수 있으며, 모델 기반으로 스키마를 정의한 뒤...&quot;
 }
 </code></pre>
-
-필드명 | 타입 | 설명
--- | -- | --
-difficulty | string | 요청한 난이도 그대로 반환 (상, 중, 하)
-question | string | 생성된 면접 질문 문장
-answer | string | 질문에 대한 예상 답변 텍스트
-
-
+</li>
+</ul>
 <!-- notionvc: 8651adc3-9ebd-4ce4-af4d-821cea447354 -->
