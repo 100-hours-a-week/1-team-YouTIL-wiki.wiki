@@ -121,6 +121,7 @@ deploy |
 ![image](https://github.com/user-attachments/assets/be06322e-7af8-4c86-81ec-001edd843055)
 
 > erd cloud : https://www.erdcloud.com/d/fmghTSSZkqY7cL776
+
 > 테이블 정의서 : https://www.notion.so/1d6327b0321880859bbce542d5ad0083?pvs=4
 
 <br />
