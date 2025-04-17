@@ -18,10 +18,10 @@
 <br />
 
 ## 설계과제
-1차 설계 과제   
+프론트엔드 기술 스택 근거 작성   
 https://www.notion.so/1d0327b0321881e5b38fe961c39f7d6e?pvs=4
 
-2차 설계 과제 - draw.io로 열기   
+Flow Chart - draw.io로 열기   
 https://drive.google.com/file/d/14Ha3Gbat4fT5hjBydg9554Hu1-v646hp/view?usp=sharing
 
 
