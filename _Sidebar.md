@@ -9,7 +9,7 @@
 - [1. Frontend Wiki](./Frontend-Wiki)
 - [2. Backend Wiki](./Backend-Wiki)
 - [3. Cloud Wiki](https://github.com/100-hours-a-week/1-team-YouTIL-cloud/wiki/home)
-- [4. AI Wiki](./AI-Wiki)
+- [4. AI Wiki](https://github.com/100-hours-a-week/1-team-YouTIL-ai/wiki/home)
 
 ---
 
