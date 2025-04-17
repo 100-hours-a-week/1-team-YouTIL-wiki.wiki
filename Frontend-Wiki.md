@@ -17,6 +17,10 @@
 
 <br />
 
+## 설계과제
+1차 설계 과제
+https://drive.google.com/file/d/14Ha3Gbat4fT5hjBydg9554Hu1-v646hp/view?usp=sharing
+
 ## 개발 일정
 | 기간 | 주요 작업 |
 |------|-------------|
