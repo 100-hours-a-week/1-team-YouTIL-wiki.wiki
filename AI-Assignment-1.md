@@ -1,6 +1,6 @@
 # 단계 1: 모델 API 설계
 
-[1팀 api 명세 Template 구글 독스](https://docs.google.com/spreadsheets/d/1rRXZYbQd_aPK2ijTWzdA6RsStcZJAy0ZxAd9_azm_j0/edit?gid=1878554884#gid=1878554884)
+[1팀 api 명세 Template 구글 스프레드시트](https://docs.google.com/spreadsheets/d/1rRXZYbQd_aPK2ijTWzdA6RsStcZJAy0ZxAd9_azm_j0/edit?gid=1878554884#gid=1878554884)
 
 <h3>📍Github Commit 데이터 기반 Til 생성 API</h3>
 <ul>
