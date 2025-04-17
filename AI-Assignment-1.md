@@ -25,8 +25,6 @@ patch | String
 
 <li>
 <p>JSON body</p>
-    
-    ```json
     {
       "email": "a01088415234@gmail.com",
       "date": "2025-04-14"
@@ -53,7 +51,6 @@ patch | String
     						      ]
     		 }
     }
-    ```
 </li>
 
 <li>
@@ -74,15 +71,14 @@ patch | String
 <li>
 <p>엔드 포인트: <code>POST/user/interview_generate</code></p>
 
-스키마 항목 | 타입 | 설명
+스키마 항목 | TYPE | 설명
 -- | -- | --
-email | String | 사용자의 github 이메일 주소
-date | String | 요청 날짜 (예: 2025-04-10)
+email | String | 사용자의 github 주소
+date | String | 요청 날짜
 difficulty | String | 난이도 (상, 중, 하) 택1
-til | String | 사용자 학습 내용 (Today I Learned)
-
-
+til | String | 학습 내용 (Today I Learned)
 </li>
+
 <li>
 <p>JSON body</p>
 <pre><code class="language-json">{
