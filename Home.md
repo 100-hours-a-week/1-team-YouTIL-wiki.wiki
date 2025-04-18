@@ -3,7 +3,7 @@
 
 ### 프로젝트 기간: 2025.03.31 ~  <br>
 ### [서비스 바로가기](your-link)
-![image](https://github.com/user-attachments/assets/918a5c13-30b8-4944-b32b-b12c862a9535)
+![youtil-home](https://github.com/user-attachments/assets/b496b0dd-0f5a-42a2-969c-c273c837ec03)
 
 
 <br>
